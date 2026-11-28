@@ -60,9 +60,17 @@
       <li><strong>Efficiency:</strong> reducing the computational and sample cost of reinforcement learning post-training, so that it can run on modest hardware.</li>
       <li><strong>Digital humanities:</strong> using language models as research tools in the humanities and social sciences, where interpretations are plural and sources are noisy, which makes robust and pluralistic alignment essential.</li>
     </ul>
+    <figure>
+      <img src="papers/figures/cpj-alignment-overview.svg" alt="The alignment pipeline (human feedback, preference optimization, aligned LLM, deployment) with the four research lines of the chair: robustness, efficiency, pluralistic alignment and digital humanities" loading="lazy">
+      <figcaption>The four research lines of the chair along the alignment pipeline.</figcaption>
+    </figure>
     <p><strong>Code:</strong> <a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a>, an experimental framework for LLM-based decision pipelines.
        It applies structured shift operators to a domain (input distribution shift, noise and format drift, constraint changes such as budgets, penalties and priorities, calibration drift),
        then lightweight correction modules (normalization, recalibration, low-cost adapters), and measures distribution divergence, constraint violation rate and an entropy-based uncertainty proxy.</p>
+    <figure>
+      <img src="papers/figures/shiftlab-pipeline.svg" alt="SHIFT-Lab pipeline: domain, shift operator, correction module, evaluation" loading="lazy">
+      <figcaption>SHIFT-Lab: a structured shift is applied to an LLM-based decision pipeline, a lightweight correction module tries to restore performance, and the result is evaluated.</figcaption>
+    </figure>
     <p><strong>People:</strong> Youssef Rekik (PhD student, from 2027); Emma Carpanin (Master's student, 2026); Mohammad Amanlou, Yasaman Amou Jafari, Amir MalekHosseini (Bachelor's students, 2026)</p>
   </section>
 
@@ -78,6 +86,11 @@
       <li><strong>Algorithm selection:</strong> a comparison of Bellman-based (CQL), sequence-based (Decision Transformer) and hybrid (Critic-Guided Decision Transformer) offline RL
           on the open stochastic telecom environment mobile-env, across several sources of stochasticity.</li>
     </ul>
+    <figure>
+      <img src="papers/figures/network-mro-simulated-network.png" alt="Hexagonal layout of the simulated New Radio network, with numbered cells, base station sites and handover directions" loading="lazy">
+      <figcaption>The simulated New Radio network used for mobility robustness optimization. The agent tunes the cell individual offset of a single cell pair, by steps of ±1 dB within [−8, +8] dB,
+        from logged counts of handover events (failures, ping-pongs, early and late handovers).</figcaption>
+    </figure>
     <p><strong>Results.</strong> On a realistic New Radio network at 3.5 GHz with a mix of service types, offline RL improves on rule-based MRO by up to 7%, and the same dataset can be reused to train policies for other objectives.
        Across sources of stochasticity, CQL gives the most robust policies, while sequence-based methods stay competitive and can outperform it when the dataset contains enough high-return trajectories.
        This gives practical guidance for choosing algorithms in AI-driven network control (O-RAN, 6G).</p>
@@ -96,6 +109,11 @@
        representation and reasoning, prediction and simulation, adaptive control, and decision synthesis.
        Representative RAN control solutions are mapped onto these capabilities across slow, medium, fast and cross-timescale applications, to show how they combine in hybrid AI systems.
        The survey also reviews datasets, benchmarks, simulators, digital twins and experimental platforms.</p>
+    <figure>
+      <img src="papers/figures/hybrid-ran-capabilities.png" alt="Diagram of AI-native RAN control: network entities, protocol layers and timescales feed a network perception block, which drives four capabilities (representation and reasoning, prediction and simulation, adaptive control, decision synthesis) that produce actions" loading="lazy">
+      <figcaption>AI-native RAN control as a distributed decision-making system. Network entities operating across protocol layers and timescales observe a dynamic environment and interact through coupled control loops,
+        which calls for four complementary capabilities: representation and reasoning, prediction and simulation, adaptive control, and decision synthesis.</figcaption>
+    </figure>
     <p><strong>Findings.</strong> Closed-loop experimental resources exist, but standardized tasks, metrics and evaluation protocols are missing.
        Open directions include integrating capabilities, multi-agent and cross-timescale coordination, constraint handling, and reproducible closed-loop evaluation.</p>
     <p><strong>People:</strong> Sabrine Aroua, Osama Arouk</p>
@@ -115,6 +133,10 @@
       <li><strong>Fast adaptation:</strong> a meta-RL framework combining bi-level (Reptile-style) optimization with a hybrid actor-critic. A shared state feature extractor is meta-learned jointly by the actor and the critic to transfer knowledge and avoid overfitting to dominant task profiles,
           and the outer- and inner-loop actors share parameters to adapt faster to recurring tasks.</li>
     </ul>
+    <figure>
+      <img src="papers/figures/energy-meta-rl-architecture.png" alt="Meta-RL architecture: a meta model with a feature extractor and a critic, and an inner loop with a feature extractor, critic and actor, with an actor-specific storage" loading="lazy">
+      <figcaption>Meta-RL architecture. Red arrows show the interactions between the inner and outer loops, through which each task's knowledge is propagated to the meta-model; dashed arrows show the gradient flow.</figcaption>
+    </figure>
     <p><strong>Results.</strong> On real building energy data covering nearly a decade, the methods reduce operating costs by up to 15%, converge faster, are more robust to distribution shifts, and the meta-RL framework adapts better than conventional RL and meta-RL baselines.</p>
     <p><strong>People:</strong> Théo Zangato (PhD), Aomar Osmani</p>
     <p><strong>Papers:</strong>
