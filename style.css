@@ -323,19 +323,40 @@ pre.bibtex {
   line-height: 1.45;
 }
 
-/* Project figures: kept small, click to open full size */
-.project figure {
-  margin: 18px auto;
-  max-width: 600px;
-}
-
-.project figure img {
-  max-width: 100%;
-  max-height: 340px;
-  width: auto;
-}
-
-.project figcaption {
-  font-size: 14px;
+/* Project figures: one small figure at the top of each project, click to open full size */
+.project figure.thumb {
+  float: right;
+  width: 240px;
+  margin: 4px 0 12px 22px;
   text-align: center;
+}
+
+.project figure.thumb img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: #fff;
+}
+
+.project figure.thumb figcaption {
+  margin-top: 4px;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.project::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+@media (max-width: 600px) {
+  .project figure.thumb {
+    float: none;
+    width: 100%;
+    max-width: 360px;
+    margin: 12px auto;
+  }
 }
