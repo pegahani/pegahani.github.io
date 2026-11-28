@@ -162,8 +162,8 @@
     <h2>Imitation learning from multiple experts</h2>
     <p class="muted">2022</p>
     <figure class="thumb">
-      <a href="papers/figures/imitation-merge.svg" target="_blank" title="Open full size"><img src="papers/figures/imitation-merge.svg" alt="Two-step merging of expert trajectories" loading="lazy"></a>
-      <figcaption>Merging the experts' trajectories</figcaption>
+      <a href="papers/figures/imitation-trajectory-graph.png" target="_blank" title="Open full size"><img src="papers/figures/imitation-trajectory-graph.png" alt="Graph of the experts trajectories after removing the zero-reward plateaus, with numbered nodes and weighted edges" loading="lazy"></a>
+      <figcaption>Expert trajectories after removing zero-reward plateaus (CIKM 2022, Fig. 2)</figcaption>
     </figure>
     <p><strong>Problem.</strong> Learning a policy from the trajectories of several experts of uneven quality, in Minecraft (NeurIPS MineRL 2020 challenge), where the search space has large reward plateaus.</p>
     <p><strong>Approach.</strong> Since the task is naturally decomposable, we build a better trajectory by combining the best parts of the experts' trajectories, in two steps.
@@ -214,8 +214,8 @@
     <h2>Place embeddings across cities</h2>
     <p class="muted">2022</p>
     <figure class="thumb">
-      <a href="papers/figures/place-embeddings.svg" target="_blank" title="Open full size"><img src="papers/figures/place-embeddings.svg" alt="Place embeddings in Lille and Bordeaux linked by a translation function" loading="lazy"></a>
-      <figcaption>Translating places between two cities</figcaption>
+      <a href="papers/figures/place-embeddings-translation.png" target="_blank" title="Open full size"><img src="papers/figures/place-embeddings-translation.png" alt="Places embedded in Bordeaux and translated into the Lille embedding space, grouped by category: open air activities, museums, night life and shops, wine tourism, historical monuments" loading="lazy"></a>
+      <figcaption>Translating place embeddings from Bordeaux to Lille (SAC 2022, Fig. 1)</figcaption>
     </figure>
     <p><strong>Problem.</strong> Transferring knowledge about places from one city to another, for example to compare two cities or to reuse a successful urban or tourism strategy elsewhere.</p>
     <p><strong>Approach.</strong> A two-step semi-supervised method: place embeddings learned from users' mobility trajectories in each city separately,
