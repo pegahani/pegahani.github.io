@@ -23,6 +23,7 @@
   <ul>
     <li><a href="#cpj">Robust, pluralistic and efficient alignment of LLMs</a> (2025 –)</li>
     <li><a href="#network-control">Offline reinforcement learning for network control</a> (2025 –)</li>
+    <li><a href="#hybrid-ran">Hybrid AI for AI-native RAN control</a> (2026)</li>
     <li><a href="#energy-rl">Reinforcement learning for energy management systems</a> (2021 – 2026)</li>
     <li><a href="#drt">Learning and optimization for demand-responsive transport</a> (2020 – 2023)</li>
     <li><a href="#imitation">Imitation learning from multiple experts</a> (2022)</li>
@@ -84,6 +85,22 @@
     <p><strong>Papers:</strong>
       Selecting Offline Reinforcement Learning Algorithms for Stochastic Network Control, <em>IEEE NOMS 2026</em> <a href="https://doi.org/10.48550/arXiv.2603.03932" target="_blank">[arXiv]</a>;
       Offline Reinforcement Learning for Mobility Robustness Optimization, <em>arXiv</em> 2025 <a href="https://doi.org/10.48550/arXiv.2506.22793" target="_blank">[arXiv]</a></p>
+  </section>
+
+  <section class="project" id="hybrid-ran">
+    <h2>Hybrid AI for AI-native RAN control</h2>
+    <p class="muted">2026 · Survey</p>
+    <p><strong>Problem.</strong> AI-native radio access network (RAN) control involves interdependent decisions across network entities, protocol layers and timescales.
+       Foundation models, world models, reinforcement learning and classical optimization are all proposed for these decisions, but there is no common basis to compare the functional roles that AI and conventional methods play in them.</p>
+    <p><strong>Approach.</strong> A technique-agnostic taxonomy of RAN decision-making, defined by the role a component plays in the control loop rather than by the technique it uses, with four capabilities:
+       representation and reasoning, prediction and simulation, adaptive control, and decision synthesis.
+       Representative RAN control solutions are mapped onto these capabilities across slow, medium, fast and cross-timescale applications, to show how they combine in hybrid AI systems.
+       The survey also reviews datasets, benchmarks, simulators, digital twins and experimental platforms.</p>
+    <p><strong>Findings.</strong> Closed-loop experimental resources exist, but standardized tasks, metrics and evaluation protocols are missing.
+       Open directions include integrating capabilities, multi-agent and cross-timescale coordination, constraint handling, and reproducible closed-loop evaluation.</p>
+    <p><strong>People:</strong> Sabrine Aroua, Osama Arouk</p>
+    <p><strong>Papers:</strong> Hybrid AI for AI-Native RAN Control: A Functional Perspective, <em>arXiv</em> 2026 <a href="https://arxiv.org/abs/2611.33035" target="_blank">[arXiv]</a></p>
+    <p><strong>Resources:</strong> <a href="https://github.com/pegahani/Hybrid-AI-RAN-Survey" target="_blank">Hybrid-AI-RAN-Survey</a>, a curated list of the surveyed works and evaluation resources</p>
   </section>
 
   <section class="project" id="energy-rl">
@@ -191,6 +208,7 @@
   -->
   <ul>
     <li><a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a> (Python): structured distribution shifts and correction modules for LLM-based decision pipelines</li>
+    <li><a href="https://github.com/pegahani/Hybrid-AI-RAN-Survey" target="_blank">Hybrid-AI-RAN-Survey</a>: curated list of works and evaluation resources for hybrid AI in RAN control (arXiv 2026)</li>
     <li><a href="https://github.com/thomJeffDoe/CompareTrajectories" target="_blank">CompareTrajectories</a> (Python): merging expert trajectories for imitation learning in MineRL (CIKM 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/OPFSDP.jl" target="_blank">OPFSDP.jl</a> (Julia): semidefinite relaxations of optimal power flow with clique decompositions (IJCNN 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/SDPowerModelsDataset.jl" target="_blank">SDPowerModelsDataset.jl</a> (Julia): dataset of clique decompositions for power networks (IJCNN 2022)</li>
