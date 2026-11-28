@@ -18,7 +18,19 @@
   </nav>
 
   <h1>Projects</h1>
-  <p class="muted">Research projects, with their people, papers, and code.</p>
+  <p class="muted">Research projects, with the question, the approach, the main results, and the people, papers and code.</p>
+
+  <ul>
+    <li><a href="#cpj">Robust, pluralistic and efficient alignment of LLMs</a> (2025 –)</li>
+    <li><a href="#network-control">Offline reinforcement learning for network control</a> (2025 –)</li>
+    <li><a href="#energy-rl">Reinforcement learning for energy management systems</a> (2021 – 2026)</li>
+    <li><a href="#drt">Learning and optimization for demand-responsive transport</a> (2020 – 2023)</li>
+    <li><a href="#imitation">Imitation learning from multiple experts</a> (2022)</li>
+    <li><a href="#expert-finding">Reinforcement learning for expert finding</a> (2024)</li>
+    <li><a href="#opf">Learning clique decompositions for SDP relaxations of optimal power flow</a> (2022)</li>
+    <li><a href="#place-embeddings">Place embeddings across cities</a> (2022)</li>
+    <li><a href="#regret-mdp">MDPs with imprecise rewards</a> (PhD and follow-up work)</li>
+  </ul>
 
   <!--
   Template for a new project (copy, paste, fill in):
@@ -26,7 +38,9 @@
   <section class="project" id="short-id">
     <h2>Project title</h2>
     <p class="muted">Years · Partners or funding</p>
-    <p>Two or three sentences: the question, the approach, the main result.</p>
+    <p><strong>Problem.</strong> What is hard, and what existing methods miss.</p>
+    <p><strong>Approach.</strong> The key idea.</p>
+    <p><strong>Results.</strong> The main finding, with one number if possible.</p>
     <p><strong>People:</strong> ...</p>
     <p><strong>Papers:</strong> ...</p>
     <p><strong>Code:</strong> <a href="https://github.com/...">repository</a></p>
@@ -36,43 +50,70 @@
   <section class="project" id="cpj">
     <h2>Robust, pluralistic and efficient alignment of large language models, with applications to digital humanities</h2>
     <p class="muted">2025 – · Chaire de professeur junior, Université Lumière Lyon 2, funded by the French National Research Agency (ANR)</p>
-    <p>Large language models are aligned with human preferences through reinforcement learning and preference optimization (RLHF, DPO). My chair studies the decision-making foundations of this step, and its use in the humanities, along four lines:</p>
+    <p><strong>Problem.</strong> Large language models are aligned with human preferences through reinforcement learning and preference optimization (RLHF, DPO).
+       This step usually assumes clean feedback, a single consensus preference, training and deployment data from the same distribution, and large compute budgets. None of these holds in most real uses, and least of all in the humanities.</p>
+    <p><strong>Approach.</strong> The chair studies the decision-making foundations of alignment along four lines:</p>
     <ul>
       <li><strong>Robustness:</strong> keeping preference optimization reliable when feedback is noisy or corrupted, and when deployment data differs from training data.</li>
       <li><strong>Pluralistic alignment:</strong> aligning models with several legitimate, possibly conflicting, preference distributions instead of a single consensus, and letting personalized models learn from each other.</li>
       <li><strong>Efficiency:</strong> reducing the computational and sample cost of reinforcement learning post-training, so that it can run on modest hardware.</li>
       <li><strong>Digital humanities:</strong> using language models as research tools in the humanities and social sciences, where interpretations are plural and sources are noisy, which makes robust and pluralistic alignment essential.</li>
     </ul>
-    <p><strong>Code:</strong> <a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a>, a framework for studying distribution shifts and lightweight corrections in LLM-based decision pipelines</p>
-    <p><strong>People:</strong> Emma Carpanin (Master's student, 2026); Mohammad Amanlou, Yasaman Amou Jafari, Amir MalekHosseini (Bachelor's students, 2026)</p>
-  </section>
-
-
-  <section class="project" id="energy-rl">
-    <h2>Reinforcement learning for energy management systems</h2>
-    <p class="muted">2021 – 2026</p>
-    <p>Learning control policies for energy systems that anticipate future conditions and adapt quickly to new environments, using temporal modeling and meta-reinforcement learning.</p>
-    <p><strong>People:</strong> Théo Zangato (PhD), Aomar Osmani</p>
-    <p><strong>Papers:</strong>
-      Meta-RL with Shared Representations Enables Fast Adaptation in Energy Systems, <em>PAKDD 2026</em> <a href="https://doi.org/10.48550/arXiv.2603.08418" target="_blank">[arXiv]</a>;
-      Enhancing Decision-Making in Energy Management Systems Through Action-Independent Dynamics Learning, <em>ECAI 2024</em> <a href="https://doi.org/10.3233/FAIA241050" target="_blank">[DOI]</a></p>
-    <p><strong>Thesis:</strong> <a href="https://theses.fr/s436061" target="_blank">Améliorer la généralisation et la capacité de prévision en apprentissage par renforcement</a></p>
+    <p><strong>Code:</strong> <a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a>, an experimental framework for LLM-based decision pipelines.
+       It applies structured shift operators to a domain (input distribution shift, noise and format drift, constraint changes such as budgets, penalties and priorities, calibration drift),
+       then lightweight correction modules (normalization, recalibration, low-cost adapters), and measures distribution divergence, constraint violation rate and an entropy-based uncertainty proxy.</p>
+    <p><strong>People:</strong> Youssef Rekik (PhD student, from 2027); Emma Carpanin (Master's student, 2026); Mohammad Amanlou, Yasaman Amou Jafari, Amir MalekHosseini (Bachelor's students, 2026)</p>
   </section>
 
   <section class="project" id="network-control">
     <h2>Offline reinforcement learning for network control</h2>
     <p class="muted">2025 –</p>
-    <p>Learning to control mobile communication networks from logged data only: choosing which offline reinforcement learning algorithm to deploy, and applying offline RL to mobility robustness optimization (handover parameters).</p>
-    <p><strong>People:</strong> Nicolas Helson (Master's student), Vasileios Koutsoukis (Master's student)</p>
+    <p><strong>Problem.</strong> In mobile networks, online exploration is unsafe: a bad policy degrades service for real users. Offline RL learns from logged data only,
+       but it is not well understood how its algorithms behave under the genuinely stochastic dynamics of wireless networks (fading, noise, user mobility), and which one to deploy.</p>
+    <p><strong>Approach.</strong></p>
+    <ul>
+      <li><strong>Mobility robustness optimization (MRO):</strong> learning the Cell Individual Offset tuning of a cell pair from collected data, with Decision Transformers and Conservative Q-Learning (CQL),
+          using the same target reward and inputs (failures, ping-pongs, handover issues) as the rule-based MRO used in practice.</li>
+      <li><strong>Algorithm selection:</strong> a comparison of Bellman-based (CQL), sequence-based (Decision Transformer) and hybrid (Critic-Guided Decision Transformer) offline RL
+          on the open stochastic telecom environment mobile-env, across several sources of stochasticity.</li>
+    </ul>
+    <p><strong>Results.</strong> On a realistic New Radio network at 3.5 GHz with a mix of service types, offline RL improves on rule-based MRO by up to 7%, and the same dataset can be reused to train policies for other objectives.
+       Across sources of stochasticity, CQL gives the most robust policies, while sequence-based methods stay competitive and can outperform it when the dataset contains enough high-return trajectories.
+       This gives practical guidance for choosing algorithms in AI-driven network control (O-RAN, 6G).</p>
+    <p><strong>People:</strong> Nicolas Helson and Vasileios Koutsoukis (Master's students), Anastasios Giovanidis, Pradeepa Ramachandra, Osama Arouk</p>
     <p><strong>Papers:</strong>
       Selecting Offline Reinforcement Learning Algorithms for Stochastic Network Control, <em>IEEE NOMS 2026</em> <a href="https://doi.org/10.48550/arXiv.2603.03932" target="_blank">[arXiv]</a>;
       Offline Reinforcement Learning for Mobility Robustness Optimization, <em>arXiv</em> 2025 <a href="https://doi.org/10.48550/arXiv.2506.22793" target="_blank">[arXiv]</a></p>
   </section>
 
+  <section class="project" id="energy-rl">
+    <h2>Reinforcement learning for energy management systems</h2>
+    <p class="muted">2021 – 2026 · PhD of Théo Zangato, Université Sorbonne Paris Nord</p>
+    <p><strong>Problem.</strong> Building energy management is driven by exogenous time series that the agent does not control. Standard model-free RL neither anticipates these dynamics nor generalizes to new buildings or regimes,
+       and the environment is multi-task and non-stationary.</p>
+    <p><strong>Approach.</strong></p>
+    <ul>
+      <li><strong>Anticipation:</strong> explicit temporal representations of the action-independent dynamics, with short- and long-term forecasting modules (LSTM, Transformer) integrated into actor-critic methods such as PPO.</li>
+      <li><strong>Transfer:</strong> temporal clustering and classification of task profiles, to reuse policies between similar temporal regimes.</li>
+      <li><strong>Fast adaptation:</strong> a meta-RL framework combining bi-level (Reptile-style) optimization with a hybrid actor-critic. A shared state feature extractor is meta-learned jointly by the actor and the critic to transfer knowledge and avoid overfitting to dominant task profiles,
+          and the outer- and inner-loop actors share parameters to adapt faster to recurring tasks.</li>
+    </ul>
+    <p><strong>Results.</strong> On real building energy data covering nearly a decade, the methods reduce operating costs by up to 15%, converge faster, are more robust to distribution shifts, and the meta-RL framework adapts better than conventional RL and meta-RL baselines.</p>
+    <p><strong>People:</strong> Théo Zangato (PhD), Aomar Osmani</p>
+    <p><strong>Papers:</strong>
+      Meta-RL with Shared Representations Enables Fast Adaptation in Energy Systems, <em>PAKDD 2026</em> <a href="https://doi.org/10.48550/arXiv.2603.08418" target="_blank">[arXiv]</a>;
+      Enhancing Decision-Making in Energy Management Systems Through Action-Independent Dynamics Learning, <em>ECAI 2024</em> <a href="https://doi.org/10.3233/FAIA241050" target="_blank">[DOI]</a></p>
+    <p><strong>Thesis:</strong> <a href="https://theses.fr/s436061" target="_blank">Améliorer la généralisation et la capacité de prévision en apprentissage par renforcement</a>, defended in January 2026</p>
+  </section>
+
   <section class="project" id="drt">
     <h2>Learning and optimization for demand-responsive transport</h2>
-    <p class="muted">2020 – 2023</p>
-    <p>Combining machine learning with operations research to plan dynamic demand-responsive transport in suburban areas: predicting demand and learning heuristics for routing decisions.</p>
+    <p class="muted">2020 – 2023 · PhD of Louis Zigrand</p>
+    <p><strong>Problem.</strong> Demand-responsive transport (DRT) operators plan their drivers' routes with myopic insertion heuristics for a dynamic dial-a-ride problem (DaRP), ignoring the requests that will arrive later in the day.
+       Historical request data is also very sparse, which makes demand hard to predict.</p>
+    <p><strong>Approach.</strong> Combining machine learning with operations research: a demand forecasting model designed explicitly for the optimization that uses it,
+       whose predicted requests are inserted into the DaRP solver to build more flexible plannings at the start of the day (a look-ahead approach), and learned heuristics (<em>learnheuristics</em>) for the dynamic routing decisions.</p>
+    <p><strong>Results.</strong> Despite the data sparsity and the constraints of the DaRP model, the look-ahead approach improves the average insertion rate of an actual DRT service by up to 3.5%.</p>
     <p><strong>People:</strong> Louis Zigrand (PhD), Roberto Wolfler Calvo, Emiliano Traversi</p>
     <p><strong>Papers:</strong>
       Optimization-driven Demand Prediction Framework for Suburban Dynamic Demand-Responsive Transport Systems, <em>IJCAI 2023</em> <a href="https://doi.org/10.24963/ijcai.2023/703" target="_blank">[DOI]</a>;
@@ -83,24 +124,35 @@
   <section class="project" id="imitation">
     <h2>Imitation learning from multiple experts</h2>
     <p class="muted">2022</p>
-    <p>Learning a policy from the trajectories of several experts of different quality, by merging their trajectories.</p>
+    <p><strong>Problem.</strong> Learning a policy from the trajectories of several experts of uneven quality, in Minecraft (NeurIPS MineRL 2020 challenge), where the search space has large reward plateaus.</p>
+    <p><strong>Approach.</strong> Since the task is naturally decomposable, we build a better trajectory by combining the best parts of the experts' trajectories, in two steps.
+       First, states are compressed by Birch clustering on the cosine similarity of image embeddings learned by an encoder-decoder, which strongly reduces the state and action spaces.
+       Second, plateaus are removed (keeping only nodes with non-zero reward), trajectories are compared with a value function through the Bellman equation, and the best compatible sub-trajectories are chained together.
+       The actor is then trained on this extracted subset.</p>
+    <p><strong>Results.</strong> Training on the most rewarding extracted trajectories reaches state-of-the-art performance on the MineRL 2020 environment.</p>
     <p><strong>People:</strong> Sammy Taleb (Master's student), Aomar Osmani</p>
     <p><strong>Papers:</strong> Improving Imitation Learning by Merging Experts Trajectories, <em>CIKM 2022</em> <a href="https://doi.org/10.1145/3511808.3557616" target="_blank">[DOI]</a></p>
+    <p><strong>Code:</strong> <a href="https://github.com/thomJeffDoe/CompareTrajectories" target="_blank">CompareTrajectories</a></p>
   </section>
 
   <section class="project" id="expert-finding">
     <h2>Reinforcement learning for expert finding</h2>
     <p class="muted">2024</p>
-    <p>Locating experts from web search results: an agent learns, with deep Q-learning, which search results to explore to find information about a person.</p>
+    <p><strong>Problem.</strong> Locating highly qualified migrants and experts from the results of web search engines.</p>
+    <p><strong>Approach.</strong> Information gathering as a sequential decision problem: a deep Q-learning agent learns which results from Google, Bing, DuckDuckGo and CiteSeerX to explore in order to find information about a person.</p>
     <p><strong>People:</strong> Sammy Taleb (Master's student), Jorge García Flores, Iván Meza</p>
-    <p><strong>Papers:</strong> Reinforcement Learning for Expert Finding from Web Search Results, <em>Studies in Computational Intelligence</em>, 2024 <a href="https://doi.org/10.1007/978-3-031-40403-0_6" target="_blank">[DOI]</a></p>
+    <p><strong>Papers:</strong> Reinforcement Learning for Expert Finding from Web Search Results, <em>Advances in Knowledge Discovery and Management</em>, Studies in Computational Intelligence, Springer, 2024 <a href="https://doi.org/10.1007/978-3-031-40403-0_6" target="_blank">[DOI]</a></p>
     <p><strong>Code:</strong> <a href="https://github.com/rcln/dospordos" target="_blank">dospordos</a></p>
   </section>
 
   <section class="project" id="opf">
-    <h2>Learning for semidefinite relaxations of optimal power flow</h2>
+    <h2>Learning clique decompositions for semidefinite relaxations of optimal power flow</h2>
     <p class="muted">2022</p>
-    <p>Using machine learning to choose clique decompositions that speed up semidefinite relaxations of the optimal power flow problem.</p>
+    <p><strong>Problem.</strong> Optimal power flow (OPF) is a central, highly nonconvex and NP-hard problem in power systems. Semidefinite relaxations give tight lower bounds, but solving them on large networks requires exploiting sparsity through clique decompositions,
+       and the many valid decompositions of the same problem lead to very different solving times.</p>
+    <p><strong>Approach.</strong> Using classification and regression to identify the features that characterize a good clique decomposition, and to select decompositions accordingly.
+       The accompanying code also includes a DQN agent that learns which cliques of a decomposition to merge.</p>
+    <p><strong>Results.</strong> The decompositions selected by the learned models are comparable to the state of the art.</p>
     <p><strong>People:</strong> Charly Alizadeh (Master's student), Miguel F. Anjos, Lucas Létocart, Emiliano Traversi</p>
     <p><strong>Papers:</strong> How to Learn the Optimal Clique Decompositions in Solving Semidefinite Relaxations for OPF, <em>IJCNN 2022</em> <a href="https://doi.org/10.1109/IJCNN55064.2022.9891912" target="_blank">[DOI]</a></p>
     <p><strong>Code:</strong>
@@ -112,7 +164,10 @@
   <section class="project" id="place-embeddings">
     <h2>Place embeddings across cities</h2>
     <p class="muted">2022</p>
-    <p>Learning representations of places from location-based social networks that transfer from one city to another.</p>
+    <p><strong>Problem.</strong> Transferring knowledge about places from one city to another, for example to compare two cities or to reuse a successful urban or tourism strategy elsewhere.</p>
+    <p><strong>Approach.</strong> A two-step semi-supervised method: place embeddings learned from users' mobility trajectories in each city separately,
+       then a translation function between the two cities' places, learned from the textual and semantic similarity of the reviews written about them.</p>
+    <p><strong>Results.</strong> Experiments on TripAdvisor data from two French metropolitan areas, Lille and Bordeaux, show the effectiveness of the approach.</p>
     <p><strong>People:</strong> Christophe Haikal (Master's student), Christophe Rodrigues, Chongke Bi</p>
     <p><strong>Papers:</strong> Place embedding across cities in location-based social networks, <em>ACM SAC 2022</em> <a href="https://doi.org/10.1145/3477314.3506992" target="_blank">[DOI]</a></p>
   </section>
@@ -120,7 +175,11 @@
   <section class="project" id="regret-mdp">
     <h2>Decision-making in Markov decision processes with imprecise rewards</h2>
     <p class="muted">PhD (2016) and follow-up work</p>
-    <p>When the rewards of an MDP are only partially known, which policy should we choose, and which questions should we ask the user to learn the rewards that matter? This line of work, started in my PhD, computes policies that minimize the maximum regret and studies when deterministic policies are enough.</p>
+    <p><strong>Problem.</strong> When the rewards of an MDP are only partially known, which policy should we choose, and which questions should we ask the user to learn the rewards that matter?</p>
+    <p><strong>Approach.</strong> This line of work, started in my PhD, combines reward elicitation with minimax-regret planning.
+       Regret-based methods in the literature return optimal <em>stochastic</em> policies; we give the first optimization method that computes the optimal <em>deterministic</em> minimax-regret policy,
+       which is easier to interpret since it gives a single action in each state.</p>
+    <p><strong>Results.</strong> We show, theoretically and experimentally, cases where "determinizing" the optimal stochastic policy gives a policy far from the exact optimal deterministic one, which motivates the exact procedure.</p>
     <p><strong>Papers:</strong> Deterministic policies based on maximum regrets in MDPs with imprecise rewards, <em>AI Communications</em>, 2021 <a href="https://doi.org/10.3233/AIC-190632" target="_blank">[DOI]</a></p>
     <p><strong>Thesis:</strong> <a href="https://theses.fr/2016USPCD011" target="_blank">Elicitation and planning in Markov decision processes with unknown rewards</a>, 2016</p>
     <p><strong>Code:</strong> <a href="https://github.com/pegahani/Optimization" target="_blank">Optimization</a></p>
@@ -132,6 +191,7 @@
   -->
   <ul>
     <li><a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a> (Python): structured distribution shifts and correction modules for LLM-based decision pipelines</li>
+    <li><a href="https://github.com/thomJeffDoe/CompareTrajectories" target="_blank">CompareTrajectories</a> (Python): merging expert trajectories for imitation learning in MineRL (CIKM 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/OPFSDP.jl" target="_blank">OPFSDP.jl</a> (Julia): semidefinite relaxations of optimal power flow with clique decompositions (IJCNN 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/SDPowerModelsDataset.jl" target="_blank">SDPowerModelsDataset.jl</a> (Julia): dataset of clique decompositions for power networks (IJCNN 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/MergeDQN" target="_blank">MergeDQN</a> (Python): a DQN agent that learns to merge cliques of a decomposition (IJCNN 2022)</li>
@@ -142,7 +202,7 @@
   <footer>
     <img src="lyon2-logo-trim.png" alt="Université Lumière Lyon 2">
     <img src="eric-lab-trim.png" alt="ERIC laboratory">
-    <span>Last updated: October 2026</span>
+    <span>Last updated: November 2026</span>
   </footer>
 </body>
 </html>
