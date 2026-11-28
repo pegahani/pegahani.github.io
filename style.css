@@ -388,3 +388,74 @@ body.wide {
     margin: 12px auto;
   }
 }
+
+/* Projects: papers as a list, with their number in the heading */
+.project .papers-head {
+  margin-bottom: 4px;
+}
+
+.project ul.papers {
+  margin-top: 0;
+}
+
+.project ul.papers li {
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+/* Projects: "click to enlarge" hint, and the large view of a figure */
+.project figure.thumb a {
+  cursor: zoom-in;
+}
+
+.project figure.thumb figcaption::after {
+  content: "Click to enlarge";
+  display: block;
+  color: var(--link);
+  font-size: 12px;
+}
+
+#lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(20, 20, 20, 0.85);
+  cursor: zoom-out;
+}
+
+#lightbox[hidden] {
+  display: none;
+}
+
+#lightbox img {
+  max-width: 95vw;
+  max-height: 85vh;
+  background: #fff;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+#lightbox p {
+  max-width: 900px;
+  margin: 12px 0 0;
+  color: #fff;
+  text-align: center;
+  font-size: 15px;
+}
+
+#lightbox button {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  border: none;
+  background: none;
+  color: #fff;
+  font-size: 36px;
+  line-height: 1;
+  cursor: pointer;
+}
