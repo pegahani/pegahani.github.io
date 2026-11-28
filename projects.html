@@ -61,14 +61,14 @@
       <li><strong>Digital humanities:</strong> using language models as research tools in the humanities and social sciences, where interpretations are plural and sources are noisy, which makes robust and pluralistic alignment essential.</li>
     </ul>
     <figure>
-      <img src="papers/figures/cpj-alignment-overview.svg" alt="The alignment pipeline (human feedback, preference optimization, aligned LLM, deployment) with the four research lines of the chair: robustness, efficiency, pluralistic alignment and digital humanities" loading="lazy">
+      <a href="papers/figures/cpj-alignment-overview.svg" target="_blank" title="Open full size"><img src="papers/figures/cpj-alignment-overview.svg" alt="The alignment pipeline (human feedback, preference optimization, aligned LLM, deployment) with the four research lines of the chair: robustness, efficiency, pluralistic alignment and digital humanities" loading="lazy"></a>
       <figcaption>The four research lines of the chair along the alignment pipeline.</figcaption>
     </figure>
     <p><strong>Code:</strong> <a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a>, an experimental framework for LLM-based decision pipelines.
        It applies structured shift operators to a domain (input distribution shift, noise and format drift, constraint changes such as budgets, penalties and priorities, calibration drift),
        then lightweight correction modules (normalization, recalibration, low-cost adapters), and measures distribution divergence, constraint violation rate and an entropy-based uncertainty proxy.</p>
     <figure>
-      <img src="papers/figures/shiftlab-pipeline.svg" alt="SHIFT-Lab pipeline: domain, shift operator, correction module, evaluation" loading="lazy">
+      <a href="papers/figures/shiftlab-pipeline.svg" target="_blank" title="Open full size"><img src="papers/figures/shiftlab-pipeline.svg" alt="SHIFT-Lab pipeline: domain, shift operator, correction module, evaluation" loading="lazy"></a>
       <figcaption>SHIFT-Lab: a structured shift is applied to an LLM-based decision pipeline, a lightweight correction module tries to restore performance, and the result is evaluated.</figcaption>
     </figure>
     <p><strong>People:</strong> Youssef Rekik (PhD student, from 2027); Emma Carpanin (Master's student, 2026); Mohammad Amanlou, Yasaman Amou Jafari, Amir MalekHosseini (Bachelor's students, 2026)</p>
@@ -87,7 +87,7 @@
           on the open stochastic telecom environment mobile-env, across several sources of stochasticity.</li>
     </ul>
     <figure>
-      <img src="papers/figures/network-mro-simulated-network.png" alt="Hexagonal layout of the simulated New Radio network, with numbered cells, base station sites and handover directions" loading="lazy">
+      <a href="papers/figures/network-mro-simulated-network.png" target="_blank" title="Open full size"><img src="papers/figures/network-mro-simulated-network.png" alt="Hexagonal layout of the simulated New Radio network, with numbered cells, base station sites and handover directions" loading="lazy"></a>
       <figcaption>The simulated New Radio network used for mobility robustness optimization. The agent tunes the cell individual offset of a single cell pair, by steps of ±1 dB within [−8, +8] dB,
         from logged counts of handover events (failures, ping-pongs, early and late handovers).</figcaption>
     </figure>
@@ -110,7 +110,7 @@
        Representative RAN control solutions are mapped onto these capabilities across slow, medium, fast and cross-timescale applications, to show how they combine in hybrid AI systems.
        The survey also reviews datasets, benchmarks, simulators, digital twins and experimental platforms.</p>
     <figure>
-      <img src="papers/figures/hybrid-ran-capabilities.png" alt="Diagram of AI-native RAN control: network entities, protocol layers and timescales feed a network perception block, which drives four capabilities (representation and reasoning, prediction and simulation, adaptive control, decision synthesis) that produce actions" loading="lazy">
+      <a href="papers/figures/hybrid-ran-capabilities.png" target="_blank" title="Open full size"><img src="papers/figures/hybrid-ran-capabilities.png" alt="Diagram of AI-native RAN control: network entities, protocol layers and timescales feed a network perception block, which drives four capabilities (representation and reasoning, prediction and simulation, adaptive control, decision synthesis) that produce actions" loading="lazy"></a>
       <figcaption>AI-native RAN control as a distributed decision-making system. Network entities operating across protocol layers and timescales observe a dynamic environment and interact through coupled control loops,
         which calls for four complementary capabilities: representation and reasoning, prediction and simulation, adaptive control, and decision synthesis.</figcaption>
     </figure>
@@ -134,7 +134,7 @@
           and the outer- and inner-loop actors share parameters to adapt faster to recurring tasks.</li>
     </ul>
     <figure>
-      <img src="papers/figures/energy-meta-rl-architecture.png" alt="Meta-RL architecture: a meta model with a feature extractor and a critic, and an inner loop with a feature extractor, critic and actor, with an actor-specific storage" loading="lazy">
+      <a href="papers/figures/energy-meta-rl-architecture.png" target="_blank" title="Open full size"><img src="papers/figures/energy-meta-rl-architecture.png" alt="Meta-RL architecture: a meta model with a feature extractor and a critic, and an inner loop with a feature extractor, critic and actor, with an actor-specific storage" loading="lazy"></a>
       <figcaption>Meta-RL architecture. Red arrows show the interactions between the inner and outer loops, through which each task's knowledge is propagated to the meta-model; dashed arrows show the gradient flow.</figcaption>
     </figure>
     <p><strong>Results.</strong> On real building energy data covering nearly a decade, the methods reduce operating costs by up to 15%, converge faster, are more robust to distribution shifts, and the meta-RL framework adapts better than conventional RL and meta-RL baselines.</p>
@@ -152,6 +152,10 @@
        Historical request data is also very sparse, which makes demand hard to predict.</p>
     <p><strong>Approach.</strong> Combining machine learning with operations research: a demand forecasting model designed explicitly for the optimization that uses it,
        whose predicted requests are inserted into the DaRP solver to build more flexible plannings at the start of the day (a look-ahead approach), and learned heuristics (<em>learnheuristics</em>) for the dynamic routing decisions.</p>
+    <figure>
+      <a href="papers/figures/drt-lookahead.svg" target="_blank" title="Open full size"><img src="papers/figures/drt-lookahead.svg" alt="Look-ahead planning: historical requests train a demand forecasting model whose predicted requests are inserted, with the real requests, into a dynamic dial-a-ride solver" loading="lazy"></a>
+      <figcaption>Look-ahead planning: requests predicted from sparse historical data are inserted into the dial-a-ride solver together with the real requests.</figcaption>
+    </figure>
     <p><strong>Results.</strong> Despite the data sparsity and the constraints of the DaRP model, the look-ahead approach improves the average insertion rate of an actual DRT service by up to 3.5%.</p>
     <p><strong>People:</strong> Louis Zigrand (PhD), Roberto Wolfler Calvo, Emiliano Traversi</p>
     <p><strong>Papers:</strong>
@@ -168,6 +172,10 @@
        First, states are compressed by Birch clustering on the cosine similarity of image embeddings learned by an encoder-decoder, which strongly reduces the state and action spaces.
        Second, plateaus are removed (keeping only nodes with non-zero reward), trajectories are compared with a value function through the Bellman equation, and the best compatible sub-trajectories are chained together.
        The actor is then trained on this extracted subset.</p>
+    <figure>
+      <a href="papers/figures/imitation-merge.svg" target="_blank" title="Open full size"><img src="papers/figures/imitation-merge.svg" alt="Two-step merging of expert trajectories: compact states, then merging of the best compatible sub-trajectories, used to train the actor" loading="lazy"></a>
+      <figcaption>The two steps that build a better trajectory from the experts' ones.</figcaption>
+    </figure>
     <p><strong>Results.</strong> Training on the most rewarding extracted trajectories reaches state-of-the-art performance on the MineRL 2020 environment.</p>
     <p><strong>People:</strong> Sammy Taleb (Master's student), Aomar Osmani</p>
     <p><strong>Papers:</strong> Improving Imitation Learning by Merging Experts Trajectories, <em>CIKM 2022</em> <a href="https://doi.org/10.1145/3511808.3557616" target="_blank">[DOI]</a></p>
@@ -179,6 +187,10 @@
     <p class="muted">2024</p>
     <p><strong>Problem.</strong> Locating highly qualified migrants and experts from the results of web search engines.</p>
     <p><strong>Approach.</strong> Information gathering as a sequential decision problem: a deep Q-learning agent learns which results from Google, Bing, DuckDuckGo and CiteSeerX to explore in order to find information about a person.</p>
+    <figure>
+      <a href="papers/figures/expert-finding-loop.svg" target="_blank" title="Open full size"><img src="papers/figures/expert-finding-loop.svg" alt="Expert finding loop: search engines return candidate results, and a DQN agent chooses which result to explore next" loading="lazy"></a>
+      <figcaption>Expert finding as a sequential decision problem.</figcaption>
+    </figure>
     <p><strong>People:</strong> Sammy Taleb (Master's student), Jorge García Flores, Iván Meza</p>
     <p><strong>Papers:</strong> Reinforcement Learning for Expert Finding from Web Search Results, <em>Advances in Knowledge Discovery and Management</em>, Studies in Computational Intelligence, Springer, 2024 <a href="https://doi.org/10.1007/978-3-031-40403-0_6" target="_blank">[DOI]</a></p>
     <p><strong>Code:</strong> <a href="https://github.com/rcln/dospordos" target="_blank">dospordos</a></p>
@@ -191,6 +203,10 @@
        and the many valid decompositions of the same problem lead to very different solving times.</p>
     <p><strong>Approach.</strong> Using classification and regression to identify the features that characterize a good clique decomposition, and to select decompositions accordingly.
        The accompanying code also includes a DQN agent that learns which cliques of a decomposition to merge.</p>
+    <figure>
+      <a href="papers/figures/opf-clique-learning.svg" target="_blank" title="Open full size"><img src="papers/figures/opf-clique-learning.svg" alt="A learned model selects a good clique decomposition for the SDP relaxation of optimal power flow" loading="lazy"></a>
+      <figcaption>Choosing among valid clique decompositions with a learned model.</figcaption>
+    </figure>
     <p><strong>Results.</strong> The decompositions selected by the learned models are comparable to the state of the art.</p>
     <p><strong>People:</strong> Charly Alizadeh (Master's student), Miguel F. Anjos, Lucas Létocart, Emiliano Traversi</p>
     <p><strong>Papers:</strong> How to Learn the Optimal Clique Decompositions in Solving Semidefinite Relaxations for OPF, <em>IJCNN 2022</em> <a href="https://doi.org/10.1109/IJCNN55064.2022.9891912" target="_blank">[DOI]</a></p>
@@ -206,6 +222,10 @@
     <p><strong>Problem.</strong> Transferring knowledge about places from one city to another, for example to compare two cities or to reuse a successful urban or tourism strategy elsewhere.</p>
     <p><strong>Approach.</strong> A two-step semi-supervised method: place embeddings learned from users' mobility trajectories in each city separately,
        then a translation function between the two cities' places, learned from the textual and semantic similarity of the reviews written about them.</p>
+    <figure>
+      <a href="papers/figures/place-embeddings.svg" target="_blank" title="Open full size"><img src="papers/figures/place-embeddings.svg" alt="Place embeddings learned separately in Lille and Bordeaux, linked by a translation function learned from reviews" loading="lazy"></a>
+      <figcaption>Place embeddings in each city, linked by a translation function learned from reviews.</figcaption>
+    </figure>
     <p><strong>Results.</strong> Experiments on TripAdvisor data from two French metropolitan areas, Lille and Bordeaux, show the effectiveness of the approach.</p>
     <p><strong>People:</strong> Christophe Haikal (Master's student), Christophe Rodrigues, Chongke Bi</p>
     <p><strong>Papers:</strong> Place embedding across cities in location-based social networks, <em>ACM SAC 2022</em> <a href="https://doi.org/10.1145/3477314.3506992" target="_blank">[DOI]</a></p>
@@ -218,6 +238,10 @@
     <p><strong>Approach.</strong> This line of work, started in my PhD, combines reward elicitation with minimax-regret planning.
        Regret-based methods in the literature return optimal <em>stochastic</em> policies; we give the first optimization method that computes the optimal <em>deterministic</em> minimax-regret policy,
        which is easier to interpret since it gives a single action in each state.</p>
+    <figure>
+      <a href="papers/figures/regret-mdp.svg" target="_blank" title="Open full size"><img src="papers/figures/regret-mdp.svg" alt="Minimax-regret planning from interval rewards, with elicitation; exact deterministic policy versus determinized stochastic policy" loading="lazy"></a>
+      <figcaption>Minimax-regret planning with imprecise rewards, and elicitation of the rewards that matter.</figcaption>
+    </figure>
     <p><strong>Results.</strong> We show, theoretically and experimentally, cases where "determinizing" the optimal stochastic policy gives a policy far from the exact optimal deterministic one, which motivates the exact procedure.</p>
     <p><strong>Papers:</strong> Deterministic policies based on maximum regrets in MDPs with imprecise rewards, <em>AI Communications</em>, 2021 <a href="https://doi.org/10.3233/AIC-190632" target="_blank">[DOI]</a></p>
     <p><strong>Thesis:</strong> <a href="https://theses.fr/2016USPCD011" target="_blank">Elicitation and planning in Markov decision processes with unknown rewards</a>, 2016</p>

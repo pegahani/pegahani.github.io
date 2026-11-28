@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Place embeddings across cities</title>
+  <desc id="d">Place embeddings are learned separately in Lille and in Bordeaux from users mobility trajectories; a translation function between the two cities is learned from the textual and semantic similarity of TripAdvisor reviews of the places.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a4f8b"/></marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; fill: #222; }
+    .box { fill: #eef3f9; stroke: #1a4f8b; stroke-width: 1.5; }
+    .alt { fill: #fff; stroke: #888; stroke-width: 1.2; stroke-dasharray: 4 3; }
+    .key { fill: #fdf3e3; stroke: #b8741a; stroke-width: 1.5; }
+    .h { font-size: 15px; font-weight: 600; }
+    .s { font-size: 13px; fill: #555; }
+    .l { font-size: 12px; fill: #1a4f8b; font-style: italic; }
+    .arr { stroke: #1a4f8b; stroke-width: 1.6; fill: none; }
+  </style>
+  <rect class="box" x="10" y="10" width="180" height="64" rx="8"/>
+  <text class="h" x="100" y="38" text-anchor="middle">Lille</text>
+  <text class="s" x="100" y="56" text-anchor="middle">users' mobility trajectories</text>
+  <rect class="box" x="10" y="126" width="180" height="64" rx="8"/>
+  <text class="h" x="100" y="154" text-anchor="middle">Place embeddings</text>
+  <text class="s" x="100" y="172" text-anchor="middle">Lille</text>
+  <rect class="box" x="450" y="10" width="180" height="64" rx="8"/>
+  <text class="h" x="540" y="38" text-anchor="middle">Bordeaux</text>
+  <text class="s" x="540" y="56" text-anchor="middle">users' mobility trajectories</text>
+  <rect class="box" x="450" y="126" width="180" height="64" rx="8"/>
+  <text class="h" x="540" y="154" text-anchor="middle">Place embeddings</text>
+  <text class="s" x="540" y="172" text-anchor="middle">Bordeaux</text>
+  <rect class="box" x="230" y="10" width="180" height="64" rx="8"/>
+  <text class="h" x="320" y="38" text-anchor="middle">TripAdvisor reviews</text>
+  <text class="s" x="320" y="56" text-anchor="middle">of places in both cities</text>
+  <rect class="key" x="230" y="116" width="180" height="84" rx="8"/>
+  <text class="h" x="320" y="137" text-anchor="middle">Translation</text>
+  <text class="h" x="320" y="155" text-anchor="middle">function</text>
+  <text class="s" x="320" y="173" text-anchor="middle">textual and semantic</text>
+  <text class="s" x="320" y="190" text-anchor="middle">similarity of reviews</text>
+  <path class="arr" d="M100 74 L100 124" marker-end="url(#a)"/>
+  <path class="arr" d="M540 74 L540 124" marker-end="url(#a)"/>
+  <path class="arr" d="M320 74 L320 114" marker-end="url(#a)"/>
+  <path class="arr" d="M190 158 L228 158" marker-end="url(#a)"/>
+  <path class="arr" d="M410 158 L448 158" marker-end="url(#a)"/>
+</svg>
