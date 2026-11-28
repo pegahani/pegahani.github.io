@@ -326,7 +326,7 @@ pre.bibtex {
 /* Project figures: one small figure at the top of each project, click to open full size */
 .project figure.thumb {
   float: right;
-  width: 220px;
+  width: 285px;
   margin: 4px 0 12px 22px;
   text-align: center;
 }
