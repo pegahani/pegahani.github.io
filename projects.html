@@ -99,12 +99,10 @@
 
   <section class="project" id="curriculum">
     <h2>Curriculum learning: in which order should a model learn its tasks?</h2>
-    <p class="muted">2026 – · Work under review</p>
     <p><strong>Problem.</strong> When a model learns several tasks one after the other, as in continual and domain-incremental learning, the order of the tasks changes what it transfers from one task to the next and what it forgets.
        The number of possible orders grows factorially with the number of tasks, so the best order cannot be found by trying them all, and common curricula either fix the order in advance or choose the next task greedily.</p>
     <p><strong>Approach.</strong> The task order is treated as a decision variable, optimized jointly with the model's parameters:
        a compact model of how good an ordering is, updated from training feedback, is combined with exact combinatorial optimization to choose the next ordering to train on.</p>
-    <p><strong>Results.</strong> The paper is under review. Details, figures and code will be added here once it is published.</p>
   </section>
 
   <section class="project" id="network-control">
