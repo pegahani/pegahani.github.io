@@ -459,3 +459,158 @@ body.wide {
   line-height: 1;
   cursor: pointer;
 }
+
+/* Projects: the chair's flagship project, bolder than the others */
+.project.featured {
+  padding: 0 0 14px;
+  overflow: hidden;
+  border-width: 3px;
+  box-shadow: 0 4px 18px rgba(123, 30, 44, 0.18);
+}
+
+.project.featured > *:not(.featured-head) {
+  margin-left: 26px;
+  margin-right: 26px;
+}
+
+.featured-head {
+  padding: 26px 26px 20px;
+  background: linear-gradient(135deg, #7b1e2c 0%, #4a0f1a 100%);
+  color: #fff;
+}
+
+.featured-head .kicker {
+  margin: 0 0 6px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f1c9cf;
+}
+
+.project.featured .featured-head h2 {
+  margin: 0 0 8px;
+  padding: 0;
+  border: none;
+  color: #fff;
+  font-size: 32px;
+}
+
+.featured-head .tagline {
+  margin: 0 0 12px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.featured-head .sponsor {
+  margin: 0;
+  font-size: 13px;
+  color: #f1c9cf;
+}
+
+.featured-head a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.project.featured .lead {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.axes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 18px 0 8px;
+}
+
+.axis {
+  padding: 12px 14px;
+  border-top: 4px solid #7b1e2c;
+  border-radius: 4px;
+  background: #faf3f4;
+}
+
+.axis h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+  color: #7b1e2c;
+}
+
+.project .axis p,
+.project .platform p {
+  hyphens: none;
+}
+
+.project .axis p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: left;
+}
+
+.platforms-head {
+  margin-top: 24px;
+  color: #7b1e2c;
+}
+
+.platforms {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.platform {
+  padding: 4px 16px 10px;
+  border: 1px solid #e8d3d6;
+  border-radius: 6px;
+}
+
+.platform h4 {
+  margin: 12px 0 8px;
+  font-size: 18px;
+}
+
+.badge {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: #1a4f8b;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.badge.soon {
+  background: #888;
+}
+
+.project .platform figure.thumb {
+  float: none;
+  width: 100%;
+  margin: 0 0 10px;
+}
+
+.project .platform figure.thumb img {
+  height: 200px;
+}
+
+.project .platform p {
+  font-size: 14px;
+  text-align: left;
+}
+
+@media (max-width: 760px) {
+  .axes { grid-template-columns: 1fr 1fr; }
+  .platforms { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .project.featured { padding: 0 0 10px; }
+  .project.featured > *:not(.featured-head) { margin-left: 14px; margin-right: 14px; }
+  .axes { grid-template-columns: 1fr; }
+  .project .platform figure.thumb { max-width: none; }
+}

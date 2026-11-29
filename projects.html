@@ -21,7 +21,7 @@
   <p class="muted">Research projects, with the question, the approach, the main results, and the people, papers and code.</p>
 
   <ul>
-    <li><a href="#cpj">Robust, pluralistic and efficient alignment of LLMs</a> (2025 –)</li>
+    <li><a href="#cpj"><strong>Alignment &amp; Decision Lab</strong>: robust, pluralistic and efficient alignment of LLMs</a> (2025 –)</li>
     <li><a href="#network-control">Offline reinforcement learning for network control</a> (2025 –)</li>
     <li><a href="#hybrid-ran">Hybrid AI for AI-native RAN control</a> (2026)</li>
     <li><a href="#energy-rl">Reinforcement learning for energy management systems</a> (2021 – 2026)</li>
@@ -51,25 +51,53 @@
   </section>
   -->
 
-  <section class="project" id="cpj">
-    <h2>Robust, pluralistic and efficient alignment of large language models, with applications to digital humanities</h2>
-    <p class="muted">2025 – · Chaire de professeur junior, Université Lumière Lyon 2, funded by the French National Research Agency (ANR)</p>
-    <figure class="thumb">
-      <a href="papers/figures/shiftlab-schema.png" target="_blank" title="Open full size"><img src="papers/figures/shiftlab-schema.png" alt="SHIFT-Lab: domain, shift operators, correction modules and evaluation metrics in a decision pipeline" loading="lazy"></a>
-      <figcaption>SHIFT-Lab: perturbations and corrections in LLM decision pipelines</figcaption>
-    </figure>
-    <p><strong>Problem.</strong> Large language models are aligned with human preferences through reinforcement learning and preference optimization (RLHF, DPO).
-       This step usually assumes clean feedback, a single consensus preference, training and deployment data from the same distribution, and large compute budgets. None of these holds in most real uses, and least of all in the humanities.</p>
-    <p><strong>Approach.</strong> The chair studies the decision-making foundations of alignment along four lines:</p>
-    <ul>
-      <li><strong>Robustness:</strong> keeping preference optimization reliable when feedback is noisy or corrupted, and when deployment data differs from training data.</li>
-      <li><strong>Pluralistic alignment:</strong> aligning models with several legitimate, possibly conflicting, preference distributions instead of a single consensus, and letting personalized models learn from each other.</li>
-      <li><strong>Efficiency:</strong> reducing the computational and sample cost of reinforcement learning post-training, so that it can run on modest hardware.</li>
-      <li><strong>Digital humanities:</strong> using language models as research tools in the humanities and social sciences, where interpretations are plural and sources are noisy, which makes robust and pluralistic alignment essential.</li>
-    </ul>
-    <p><strong>Code:</strong> <a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a>, an experimental framework for LLM-based decision pipelines.
-       It applies structured shift operators to a domain (input distribution shift, noise and format drift, constraint changes such as budgets, penalties and priorities, calibration drift),
-       then lightweight correction modules (normalization, recalibration, low-cost adapters), and measures distribution divergence, constraint violation rate and an entropy-based uncertainty proxy.</p>
+  <section class="project featured" id="cpj">
+    <div class="featured-head">
+      <p class="kicker">Current flagship project · 2025 –</p>
+      <h2>Alignment &amp; Decision Lab</h2>
+      <p class="tagline">Robust, pluralistic and efficient alignment of large language models, with applications to digital humanities</p>
+      <p class="sponsor">Chaire de professeur junior, Université Lumière Lyon 2 · funded by the French National Research Agency (ANR) ·
+         <a href="https://github.com/alignment-decision-lab" target="_blank">github.com/alignment-decision-lab</a></p>
+    </div>
+
+    <p class="lead">Large language models are aligned with human preferences through reinforcement learning and preference optimization (RLHF, DPO).
+       This step usually assumes clean feedback, a single consensus preference, training and deployment data from the same distribution, and large compute budgets.
+       None of these holds in most real uses, and least of all in the humanities. The lab studies the <strong>decision-making foundations of alignment</strong> along four lines.</p>
+
+    <div class="axes">
+      <div class="axis"><h3>Robustness</h3><p>Reliable preference optimization when feedback is noisy or corrupted, and when deployment data differs from training data.</p></div>
+      <div class="axis"><h3>Pluralism</h3><p>Aligning with several legitimate, possibly conflicting, preference distributions instead of one consensus; personalized models that learn from each other.</p></div>
+      <div class="axis"><h3>Efficiency</h3><p>Lower compute and sample cost for reinforcement learning post-training, so that it runs on modest hardware.</p></div>
+      <div class="axis"><h3>Digital humanities</h3><p>Language models as research tools where interpretations are plural and sources are noisy.</p></div>
+    </div>
+
+    <h3 class="platforms-head">Experimental platforms</h3>
+    <p>Two modular research codebases, built so that one component changes while everything else stays fixed.</p>
+    <div class="platforms">
+      <div class="platform">
+        <h4>SHIFT-Lab <span class="badge">open source</span></h4>
+        <figure class="thumb">
+          <a href="papers/figures/shiftlab-schema.png" target="_blank" title="Open full size"><img src="papers/figures/shiftlab-schema.png" alt="SHIFT-Lab: domain, shift operators, correction modules and evaluation metrics in a decision pipeline" loading="lazy"></a>
+          <figcaption>SHIFT-Lab: perturbations and corrections in LLM decision pipelines</figcaption>
+        </figure>
+        <p><strong>Distribution shift in LLM-based decision pipelines.</strong>
+           Structured shift operators (input distribution shift, noise and format drift, changes of budgets, penalties and priorities, calibration drift),
+           lightweight corrections (normalization, recalibration, low-cost adapters), and metrics: distribution divergence, constraint violation rate, entropy-based uncertainty.</p>
+        <p><a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">Code on GitHub →</a></p>
+      </div>
+      <div class="platform">
+        <h4>REWARD-Lab <span class="badge soon">code coming soon</span></h4>
+        <figure class="thumb">
+          <a href="papers/figures/rewardlab-schema.png" target="_blank" title="Open full size"><img src="papers/figures/rewardlab-schema.png" alt="REWARD-Lab: task environment, feedback generation with noise and bias, objective and optimization, learned policy" loading="lazy"></a>
+          <figcaption>REWARD-Lab: preference-based RL under uncertain feedback</figcaption>
+        </figure>
+        <p><strong>Comparing reward objectives for fine-tuning.</strong>
+           Task, model and optimizer are fixed; only the supervision signal and the training objective vary.
+           Pluggable judges (data, noisy, pairwise, hybrid, length-penalty) produce a common feedback signal, and objectives (scalar, supervised, DPO, pairwise DPO) turn it into a loss,
+           for objective-level ablations, robustness to noisy feedback and detection of reward over-optimization.</p>
+      </div>
+    </div>
+
     <p><strong>People:</strong> Youssef Rekik (PhD student, from 2027); Emma Carpanin (Master's student, 2026); Mohammad Amanlou, Yasaman Amou Jafari, Amir MalekHosseini (Bachelor's students, 2026)</p>
   </section>
 
