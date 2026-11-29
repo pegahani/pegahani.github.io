@@ -27,10 +27,7 @@
     <li><a href="#energy-rl">Reinforcement learning for energy management systems</a> (2021 – 2026)</li>
     <li><a href="#drt">Learning and optimization for demand-responsive transport</a> (2020 – 2023)</li>
     <li><a href="#imitation">Imitation learning from multiple experts</a> (2022)</li>
-    <li><a href="#expert-finding">Reinforcement learning for expert finding</a> (2024)</li>
     <li><a href="#opf">Learning clique decompositions for SDP relaxations of optimal power flow</a> (2022)</li>
-    <li><a href="#place-embeddings">Place embeddings across cities</a> (2022)</li>
-    <li><a href="#regret-mdp">MDPs with imprecise rewards</a> (PhD and follow-up work)</li>
   </ul>
 
   <!--
@@ -215,22 +212,6 @@
     <p><strong>Code:</strong> <a href="https://github.com/thomJeffDoe/CompareTrajectories" target="_blank">CompareTrajectories</a></p>
   </section>
 
-  <section class="project" id="expert-finding">
-    <h2>Reinforcement learning for expert finding</h2>
-    <p class="muted">2024</p>
-    <figure class="thumb">
-      <a href="papers/figures/expert-finding-architecture.png" target="_blank" title="Open full size"><img src="papers/figures/expert-finding-architecture.png" alt="A DRL agent receives seed names and chooses which snippets of the web search engine to read, updating an information state with institutions and years" loading="lazy"></a>
-      <figcaption>DRL architecture for finding experts in web search results</figcaption>
-    </figure>
-    <p><strong>Problem.</strong> Locating highly qualified migrants and experts from the results of web search engines.</p>
-    <p><strong>Approach.</strong> Information gathering as a sequential decision problem: a deep Q-learning agent learns which results from Google, Bing, DuckDuckGo and CiteSeerX to explore in order to find information about a person.</p>
-    <p class="papers-head"><strong>Papers (1):</strong></p>
-    <ul class="papers">
-      <li>Reinforcement Learning for Expert Finding from Web Search Results, <em>Advances in Knowledge Discovery and Management</em>, Studies in Computational Intelligence, Springer, 2024 <a href="https://doi.org/10.1007/978-3-031-40403-0_6" target="_blank">[DOI]</a></li>
-    </ul>
-    <p><strong>Code:</strong> <a href="https://github.com/rcln/dospordos" target="_blank">dospordos</a></p>
-  </section>
-
   <section class="project" id="opf">
     <h2>Learning clique decompositions for semidefinite relaxations of optimal power flow</h2>
     <p class="muted">2022</p>
@@ -253,56 +234,16 @@
       <a href="https://github.com/charlyalizadeh/MergeDQN" target="_blank">MergeDQN</a></p>
   </section>
 
-  <section class="project" id="place-embeddings">
-    <h2>Place embeddings across cities</h2>
-    <p class="muted">2022</p>
-    <figure class="thumb">
-      <a href="papers/figures/place-embeddings-translation.png" target="_blank" title="Open full size"><img src="papers/figures/place-embeddings-translation.png" alt="Places embedded in Bordeaux and translated into the Lille embedding space, grouped by category: open air activities, museums, night life and shops, wine tourism, historical monuments" loading="lazy"></a>
-      <figcaption>Translating place embeddings from Bordeaux to Lille (SAC 2022, Fig. 1)</figcaption>
-    </figure>
-    <p><strong>Problem.</strong> Transferring knowledge about places from one city to another, for example to compare two cities or to reuse a successful urban or tourism strategy elsewhere.</p>
-    <p><strong>Approach.</strong> A two-step semi-supervised method: place embeddings learned from users' mobility trajectories in each city separately,
-       then a translation function between the two cities' places, learned from the textual and semantic similarity of the reviews written about them.</p>
-    <p><strong>Results.</strong> Experiments on TripAdvisor data from two French metropolitan areas, Lille and Bordeaux, show the effectiveness of the approach.</p>
-    <p class="papers-head"><strong>Papers (1):</strong></p>
-    <ul class="papers">
-      <li>Place embedding across cities in location-based social networks, <em>ACM SAC 2022</em> <a href="https://doi.org/10.1145/3477314.3506992" target="_blank">[DOI]</a></li>
-    </ul>
-  </section>
-
-  <section class="project" id="regret-mdp">
-    <h2>Decision-making in Markov decision processes with imprecise rewards</h2>
-    <p class="muted">PhD (2016) and follow-up work</p>
-    <figure class="thumb">
-      <a href="papers/figures/regret-trident-mdp.png" target="_blank" title="Open full size"><img src="papers/figures/regret-trident-mdp.png" alt="The Trident MDP: from state S2, actions a0 and a1 lead to S0 and S1, and action a2 leads to either with transition probabilities" loading="lazy"></a>
-      <figcaption>The Trident MDP, where determinizing the stochastic policy fails</figcaption>
-    </figure>
-    <p><strong>Problem.</strong> When the rewards of an MDP are only partially known, which policy should we choose, and which questions should we ask the user to learn the rewards that matter?</p>
-    <p><strong>Approach.</strong> This line of work, started in my PhD, combines reward elicitation with minimax-regret planning.
-       Regret-based methods in the literature return optimal <em>stochastic</em> policies; we give the first optimization method that computes the optimal <em>deterministic</em> minimax-regret policy,
-       which is easier to interpret since it gives a single action in each state.</p>
-    <p><strong>Results.</strong> We show, theoretically and experimentally, cases where "determinizing" the optimal stochastic policy gives a policy far from the exact optimal deterministic one, which motivates the exact procedure.</p>
-    <p class="papers-head"><strong>Papers (1):</strong></p>
-    <ul class="papers">
-      <li>Deterministic policies based on maximum regrets in MDPs with imprecise rewards, <em>AI Communications</em>, 2021 <a href="https://doi.org/10.3233/AIC-190632" target="_blank">[DOI]</a></li>
-    </ul>
-    <p><strong>Thesis:</strong> <a href="https://theses.fr/2016USPCD011" target="_blank">Elicitation and planning in Markov decision processes with unknown rewards</a>, 2016</p>
-    <p><strong>Code:</strong> <a href="https://github.com/pegahani/Optimization" target="_blank">Optimization</a></p>
-  </section>
-
   <h2>Software and code</h2>
   <!-- One line per repository:
     <li><a href="https://github.com/...">name</a>: one sentence on what it does (paper it accompanies)</li>
   -->
   <ul>
-    <li><a href="https://github.com/alignment-decision-lab/shiftlab-llm" target="_blank">SHIFT-Lab</a> (Python): structured distribution shifts and correction modules for LLM-based decision pipelines</li>
     <li><a href="https://github.com/pegahani/Hybrid-AI-RAN-Survey" target="_blank">Hybrid-AI-RAN-Survey</a>: curated list of works and evaluation resources for hybrid AI in RAN control (arXiv 2026)</li>
     <li><a href="https://github.com/thomJeffDoe/CompareTrajectories" target="_blank">CompareTrajectories</a> (Python): merging expert trajectories for imitation learning in MineRL (CIKM 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/OPFSDP.jl" target="_blank">OPFSDP.jl</a> (Julia): semidefinite relaxations of optimal power flow with clique decompositions (IJCNN 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/SDPowerModelsDataset.jl" target="_blank">SDPowerModelsDataset.jl</a> (Julia): dataset of clique decompositions for power networks (IJCNN 2022)</li>
     <li><a href="https://github.com/charlyalizadeh/MergeDQN" target="_blank">MergeDQN</a> (Python): a DQN agent that learns to merge cliques of a decomposition (IJCNN 2022)</li>
-    <li><a href="https://github.com/rcln/dospordos" target="_blank">dospordos</a> (Python): deep Q-learning for expert finding in search engine results (2024)</li>
-    <li><a href="https://github.com/pegahani/Optimization" target="_blank">Optimization</a> (Python): minimax-regret policies for MDPs with imprecise rewards (AI Communications 2021)</li>
   </ul>
 
   <footer>
