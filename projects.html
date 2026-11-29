@@ -6,7 +6,7 @@
   <title>Projects · Pegah Alizadeh</title>
   <meta name="description" content="Research projects, papers and code of Pegah Alizadeh (Université Lumière Lyon 2, ERIC laboratory).">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body class="wide">
   <nav>
@@ -66,7 +66,7 @@
     <div class="axes">
       <div class="axis"><h3>Robustness</h3><p>Reliable preference optimization when feedback is noisy or corrupted, and when deployment data differs from training data.</p></div>
       <div class="axis"><h3>Pluralism</h3><p>Aligning with several legitimate, possibly conflicting, preference distributions instead of one consensus; personalized models that learn from each other.</p></div>
-      <div class="axis"><h3>Efficiency</h3><p>Lower compute, data and energy cost for reinforcement learning post-training of language models, so that it runs on modest hardware.</p></div>
+      <div class="axis"><h3>Efficiency and frugality</h3><p>Frugal post-training: lower compute, data and energy cost for reinforcement learning on language models, so that alignment runs on modest hardware.</p></div>
       <div class="axis"><h3>Digital humanities</h3><p>Language models as research tools where interpretations are plural and sources are noisy.</p></div>
     </div>
 
@@ -319,10 +319,10 @@
     // Click a project figure to see it large on this page; click anywhere or press Escape to close.
     (function () {
       var box = document.getElementById('lightbox'), img = box.querySelector('img'), cap = box.querySelector('p');
-      document.querySelectorAll('.project figure.thumb a').forEach(function (a) {
-        a.addEventListener('click', function (e) {
+      document.querySelectorAll('.project figure.thumb').forEach(function (fig) {
+        var a = fig.querySelector('a');
+        fig.addEventListener('click', function (e) {
           e.preventDefault();
-          var fig = a.closest('figure');
           img.src = a.href; img.alt = a.querySelector('img').alt;
           cap.textContent = fig.querySelector('figcaption').textContent;
           box.hidden = false;

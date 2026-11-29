@@ -404,6 +404,7 @@ body.wide {
 }
 
 /* Projects: "click to enlarge" hint, and the large view of a figure */
+.project figure.thumb,
 .project figure.thumb a {
   cursor: zoom-in;
 }
