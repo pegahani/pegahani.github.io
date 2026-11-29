@@ -6,7 +6,7 @@
   <title>Projects · Pegah Alizadeh</title>
   <meta name="description" content="Research projects, papers and code of Pegah Alizadeh (Université Lumière Lyon 2, ERIC laboratory).">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="wide">
   <nav>
@@ -53,8 +53,7 @@
       <p class="kicker">Current flagship project · 2025 –</p>
       <h2>Alignment &amp; Decision Lab</h2>
       <p class="tagline">Robust, pluralistic and efficient alignment of large language models, with applications to digital humanities</p>
-      <p class="sponsor">Chaire de professeur junior, Université Lumière Lyon 2 · funded by the French National Research Agency (ANR) ·
-         <a href="https://github.com/alignment-decision-lab" target="_blank">github.com/alignment-decision-lab</a></p>
+      <p class="sponsor">Chaire de professeur junior, Université Lumière Lyon 2 · funded by the French National Research Agency (ANR)</p>
     </div>
 
     <p class="lead">Large language models are aligned with human preferences through reinforcement learning and preference optimization (RLHF, DPO).
@@ -66,32 +65,6 @@
       <div class="axis"><h3>Pluralism</h3><p>Aligning with several legitimate, possibly conflicting, preference distributions instead of one consensus; personalized models that learn from each other.</p></div>
       <div class="axis"><h3>Efficiency and frugality</h3><p>Frugal post-training: lower compute, data and energy cost for reinforcement learning on language models, so that alignment runs on modest hardware.</p></div>
       <div class="axis"><h3>Digital humanities</h3><p>Language models as research tools where interpretations are plural and sources are noisy.</p></div>
-    </div>
-
-    <h3 class="platforms-head">Experimental platforms</h3>
-    <p>Two modular research codebases, built so that one component changes while everything else stays fixed.</p>
-    <div class="platforms">
-      <div class="platform">
-        <h4>SHIFT-Lab</h4>
-        <figure class="thumb">
-          <a href="papers/figures/shiftlab-schema.png" target="_blank" title="Open full size"><img src="papers/figures/shiftlab-schema.png" alt="SHIFT-Lab: domain, shift operators, correction modules and evaluation metrics in a decision pipeline" loading="lazy"></a>
-          <figcaption>SHIFT-Lab: perturbations and corrections in LLM decision pipelines</figcaption>
-        </figure>
-        <p><strong>Distribution shift in LLM-based decision pipelines.</strong>
-           Structured shift operators (input distribution shift, noise and format drift, changes of budgets, penalties and priorities, calibration drift),
-           lightweight corrections (normalization, recalibration, low-cost adapters), and metrics: distribution divergence, constraint violation rate, entropy-based uncertainty.</p>
-      </div>
-      <div class="platform">
-        <h4>REWARD-Lab</h4>
-        <figure class="thumb">
-          <a href="papers/figures/rewardlab-schema.png" target="_blank" title="Open full size"><img src="papers/figures/rewardlab-schema.png" alt="REWARD-Lab: task environment, feedback generation with noise and bias, objective and optimization, learned policy" loading="lazy"></a>
-          <figcaption>REWARD-Lab: preference-based RL under uncertain feedback</figcaption>
-        </figure>
-        <p><strong>Comparing reward objectives for fine-tuning.</strong>
-           Task, model and optimizer are fixed; only the supervision signal and the training objective vary.
-           Pluggable judges (data, noisy, pairwise, hybrid, length-penalty) produce a common feedback signal, and objectives (scalar, supervised, DPO, pairwise DPO) turn it into a loss,
-           for objective-level ablations, robustness to noisy feedback and detection of reward over-optimization.</p>
-      </div>
     </div>
 
     <p><strong>People:</strong> Youssef Rekik (PhD student, from 2027); Emma Carpanin (Master's student, 2026); Mohammad Amanlou, Yasaman Amou Jafari, Amir MalekHosseini (Bachelor's students, 2026)</p>

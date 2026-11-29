@@ -522,7 +522,7 @@ body.wide {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 12px;
-  margin: 18px 0 8px;
+  margin: 18px 0 18px;
 }
 
 .axis {
@@ -538,8 +538,7 @@ body.wide {
   color: #7b1e2c;
 }
 
-.project .axis p,
-.project .platform p {
+.project .axis p {
   hyphens: none;
 }
 
@@ -550,52 +549,12 @@ body.wide {
   text-align: left;
 }
 
-.platforms-head {
-  margin-top: 24px;
-  color: #7b1e2c;
-}
-
-.platforms {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  margin-bottom: 12px;
-}
-
-.platform {
-  padding: 4px 16px 10px;
-  border: 1px solid #e8d3d6;
-  border-radius: 6px;
-}
-
-.platform h4 {
-  margin: 12px 0 8px;
-  font-size: 18px;
-}
-
-.project .platform figure.thumb {
-  float: none;
-  width: 100%;
-  margin: 0 0 10px;
-}
-
-.project .platform figure.thumb img {
-  height: 250px;
-}
-
-.project .platform p {
-  font-size: 14px;
-  text-align: left;
-}
-
 @media (max-width: 760px) {
   .axes { grid-template-columns: 1fr 1fr; }
-  .platforms { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 600px) {
   .project.featured { padding: 0 0 10px; }
   .project.featured > *:not(.featured-head) { margin-left: 14px; margin-right: 14px; }
   .axes { grid-template-columns: 1fr; }
-  .project .platform figure.thumb { max-width: none; }
 }
